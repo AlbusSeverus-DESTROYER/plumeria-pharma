@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #0f172a;
+  --brand-green: #059669;
+  --brand-dark: #047857;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  color: #0f172a;
+  overflow-x: hidden;
+  background-color: #d8f7eb;
+}
+
+/* Smooth 360-degree Y-axis rotation for the logo */
+@keyframes spinY360 {
+  from {
+    transform: perspective(900px) rotateY(0deg);
+  }
+  to {
+    transform: perspective(900px) rotateY(360deg);
+  }
+}
+
+/* Flat orbit ring rotation */
+@keyframes spin360 {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spin-slow {
+  animation: spinY360 12s linear infinite;
+  transform-style: preserve-3d;
+}
+
+.spin-orbit {
+  animation: spin360 45s linear infinite reverse;
+}
+
+.brand-gradient {
+  background: linear-gradient(135deg, #0f172a 0%, #059669 100%);
+}
