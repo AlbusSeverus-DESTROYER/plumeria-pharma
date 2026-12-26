@@ -1,7 +1,166 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
   <url><loc>https://plumeria-pharma.vercel.app/</loc></url>
   <url><loc>https://plumeria-pharma.vercel.app/about</loc></url>
-  <url><loc>https://plumeria-pharma.vercel.app/products</loc></url>
+  <url>
+    <loc>https://plumeria-pharma.vercel.app/products</loc>
+
+    <!-- Dzest sf -->
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Dzest%20Sf.1.png</image:loc>
+      <image:title>Dzest sf - Plumeria Pharmaceutical</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Dzest%20Sf.2.1.png</image:loc>
+      <image:title>Dzest sf Composition Label - Plumeria Pharmaceutical</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Dzest%20Sf.2.png</image:loc>
+      <image:title>Dzest sf Packaging - Plumeria Pharmaceutical</image:title>
+    </image:image>
+
+    <!-- Lumipar 125 -->
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Lumipar%20125.1.png</image:loc>
+      <image:title>Lumipar 125 - Plumeria Pharmaceutical</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Lumipar%20125.2.1.png</image:loc>
+      <image:title>Lumipar 125 Composition Label - Plumeria Pharmaceutical</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Lumipar%20125.2.png</image:loc>
+      <image:title>Lumipar 125 Packaging - Plumeria Pharmaceutical</image:title>
+    </image:image>
+
+    <!-- Lumipar 250 -->
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Lumipar%20250.1.png</image:loc>
+      <image:title>Lumipar 250 - Plumeria Pharmaceutical</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Lumipar%20250.2.1.png</image:loc>
+      <image:title>Lumipar 250 Composition Label - Plumeria Pharmaceutical</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Lumipar%20250.2.png</image:loc>
+      <image:title>Lumipar 250 Packaging - Plumeria Pharmaceutical</image:title>
+    </image:image>
+
+    <!-- PBM Oil -->
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/PBM%20Oil.1.png</image:loc>
+      <image:title>PBM Oil - Plumeria Pharmaceutical</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/PBM%20Oil.2.1.png</image:loc>
+      <image:title>PBM Oil Composition Label - Plumeria Pharmaceutical</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/PBM%20Oil.2.png</image:loc>
+      <image:title>PBM Oil Packaging - Plumeria Pharmaceutical</image:title>
+    </image:image>
+
+    <!-- Plucita-Plus -->
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Plucita-Plus.1.png</image:loc>
+      <image:title>Plucita-Plus - Plumeria Pharmaceutical</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Plucita-Plus.2.1.png</image:loc>
+      <image:title>Plucita-Plus Composition Label - Plumeria Pharmaceutical</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Plucita-Plus.2.png</image:loc>
+      <image:title>Plucita-Plus Packaging - Plumeria Pharmaceutical</image:title>
+    </image:image>
+
+    <!-- Plucort-6 -->
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Plucort-6.1.png</image:loc>
+      <image:title>Plucort-6 - Plumeria Pharmaceutical</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Plucort-6.2.1.png</image:loc>
+      <image:title>Plucort-6 Composition Label - Plumeria Pharmaceutical</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Plucort-6.2.png</image:loc>
+      <image:title>Plucort-6 Packaging - Plumeria Pharmaceutical</image:title>
+    </image:image>
+
+    <!-- Plufer-XT -->
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Plufer-XT.1.png</image:loc>
+      <image:title>Plufer-XT - Plumeria Pharmaceutical</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Plufer-XT.2.1.png</image:loc>
+      <image:title>Plufer-XT Composition Label - Plumeria Pharmaceutical</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Plufer-XT.2.png</image:loc>
+      <image:title>Plufer-XT Packaging - Plumeria Pharmaceutical</image:title>
+    </image:image>
+
+    <!-- Plupanta-DSR -->
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Plupanta-DSR.1.png</image:loc>
+      <image:title>Plupanta-DSR - Plumeria Pharmaceutical</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Plupanta-DSR.2.1.png</image:loc>
+      <image:title>Plupanta-DSR Composition Label - Plumeria Pharmaceutical</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Plupanta-DSR.2.png</image:loc>
+      <image:title>Plupanta-DSR Packaging - Plumeria Pharmaceutical</image:title>
+    </image:image>
+
+    <!-- PLUVINEX Syrup -->
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/PLUVINEX%20Syrup.1.png</image:loc>
+      <image:title>Pluvinex Syrup - Plumeria Pharmaceutical</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/PLUVINEX%20Syrup.2.1.png</image:loc>
+      <image:title>Pluvinex Syrup Composition Label - Plumeria Pharmaceutical</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/PLUVINEX%20Syrup.2.png</image:loc>
+      <image:title>Pluvinex Syrup Packaging - Plumeria Pharmaceutical</image:title>
+    </image:image>
+
+    <!-- Pluvinex+Cap -->
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Pluvinex+Cap.1.png</image:loc>
+      <image:title>Pluvinex+Cap - Plumeria Pharmaceutical</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Pluvinex+Cap.2.1.png</image:loc>
+      <image:title>Pluvinex+Cap Composition Label - Plumeria Pharmaceutical</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Pluvinex+Cap.2.png</image:loc>
+      <image:title>Pluvinex+Cap Packaging - Plumeria Pharmaceutical</image:title>
+    </image:image>
+
+    <!-- Xcitocal -->
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Xcitocal.1.png</image:loc>
+      <image:title>Xcitocal - Plumeria Pharmaceutical</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Xcitocal.2.1.png</image:loc>
+      <image:title>Xcitocal Composition Label - Plumeria Pharmaceutical</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://plumeria-pharma.vercel.app/images/Xcitocal.2.png</image:loc>
+      <image:title>Xcitocal Packaging - Plumeria Pharmaceutical</image:title>
+    </image:image>
+  </url>
   <url><loc>https://plumeria-pharma.vercel.app/contact</loc></url>
 </urlset>
